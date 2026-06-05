@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI & ML Internship - Task 5
 
 ## Task
@@ -32,3 +33,7 @@ Heart Disease Dataset
 - task5.ipynb
 - heart.csv
 - README.md
+=======
+# AI-ML-Task5
+Decision Tree and Random Forest classification with feature importance and cross-validation.
+>>>>>>> b11a346c49386e4f03fbd7c4fb0a3e19fb817dfa
